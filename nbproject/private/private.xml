@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project-private xmlns="http://www.netbeans.org/ns/project-private/1">
+    <editor-bookmarks xmlns="http://www.netbeans.org/ns/editor-bookmarks/2" lastBookmarkId="0"/>
+    <open-files xmlns="http://www.netbeans.org/ns/projectui-open-files/2">
+        <group>
+            <file>file:/C:/Users/MS/OneDrive/Documentos/NetBeansProjects/CinemaTicketSystem/src/model/Admin.java</file>
+            <file>file:/C:/Users/MS/OneDrive/Documentos/NetBeansProjects/CinemaTicketSystem/src/model/Customer.java</file>
+            <file>file:/C:/Users/MS/OneDrive/Documentos/NetBeansProjects/CinemaTicketSystem/src/model/User.java</file>
+            <file>file:/C:/Users/MS/OneDrive/Documentos/NetBeansProjects/CinemaTicketSystem/src/ui/ProfileDialog.java</file>
+            <file>file:/C:/Users/MS/OneDrive/Documentos/NetBeansProjects/CinemaTicketSystem/src/ui/LoginFrame.java</file>
+            <file>file:/C:/Users/MS/OneDrive/Documentos/NetBeansProjects/CinemaTicketSystem/src/model/BookingStatus.java</file>
+            <file>file:/C:/Users/MS/OneDrive/Documentos/NetBeansProjects/CinemaTicketSystem/src/model/BookingSeat.java</file>
+            <file>file:/C:/Users/MS/OneDrive/Documentos/NetBeansProjects/CinemaTicketSystem/src/model/Booking.java</file>
+            <file>file:/C:/Users/MS/OneDrive/Documentos/NetBeansProjects/CinemaTicketSystem/src/ui/CustomerPortalFrame.java</file>
+            <file>file:/C:/Users/MS/OneDrive/Documentos/NetBeansProjects/CinemaTicketSystem/src/model/Hall.java</file>
+            <file>file:/C:/Users/MS/OneDrive/Documentos/NetBeansProjects/CinemaTicketSystem/src/model/Seat.java</file>
+            <file>file:/C:/Users/MS/OneDrive/Documentos/NetBeansProjects/CinemaTicketSystem/src/model/Movie.java</file>
+            <file>file:/C:/Users/MS/OneDrive/Documentos/NetBeansProjects/CinemaTicketSystem/src/model/Show.java</file>
+            <file>file:/C:/Users/MS/OneDrive/Documentos/NetBeansProjects/CinemaTicketSystem/src/model/Ticket.java</file>
+            <file>file:/C:/Users/MS/OneDrive/Documentos/NetBeansProjects/CinemaTicketSystem/src/model/PaymentStatus.java</file>
+            <file>file:/C:/Users/MS/OneDrive/Documentos/NetBeansProjects/CinemaTicketSystem/src/model/Payment.java</file>
+            <file>file:/C:/Users/MS/OneDrive/Documentos/NetBeansProjects/CinemaTicketSystem/src/persistence/FileManager.java</file>
+            <file>file:/C:/Users/MS/OneDrive/Documentos/NetBeansProjects/CinemaTicketSystem/src/service/ReportManager.java</file>
+            <file>file:/C:/Users/MS/OneDrive/Documentos/NetBeansProjects/CinemaTicketSystem/src/service/CinemaSystem.java</file>
+            <file>file:/C:/Users/MS/OneDrive/Documentos/NetBeansProjects/CinemaTicketSystem/src/ui/PaymentTicketDialog.java</file>
+            <file>file:/C:/Users/MS/OneDrive/Documentos/NetBeansProjects/CinemaTicketSystem/src/ui/AdminDashboard.java</file>
+            <file>file:/C:/Users/MS/OneDrive/Documentos/NetBeansProjects/CinemaTicketSystem/src/ui/AppTheme.java</file>
+            <file>file:/C:/Users/MS/OneDrive/Documentos/NetBeansProjects/CinemaTicketSystem/src/Main.java</file>
+            <file>file:/C:/Users/MS/OneDrive/Documentos/NetBeansProjects/CinemaTicketSystem/src/model/TicketStatus.java</file>
+        </group>
+    </open-files>
+</project-private>
