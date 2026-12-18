@@ -1,26 +1,21 @@
 # 🎬 CinemaTicketSystem
 
-A cinema ticket booking and management system built entirely with **Java**, developed as part of the **Programming Languages 2 (PL-2)** course at the Faculty of Computers and Artificial Intelligence, Helwan University.
+A team-built Java cinema ticket booking and management system developed for **Programming Languages 2 (PL-2)** at the Faculty of Computers and Artificial Intelligence, Helwan University.
 
-## 📌 Overview
-`CinemaTicketSystem` streamlines the process of browsing movies, checking showtimes, selecting seats, and booking tickets. It applies core **Object-Oriented Programming (OOP)** principles in Java to deliver a clean, maintainable, and modular design.
-
-## ✨ Key Features
-- **Movie Listings:** Browse available movies with titles, genres, durations, and showtimes.
-- **Seat Selection:** View available and booked seats and reserve preferred spots.
-- **Ticket Booking:** Complete bookings and generate ticket summaries with total pricing.
-- **Admin Management:** Add, update, or remove movies and schedules.
-- **Object-Oriented Design:** Structured using classes, encapsulation, inheritance, and polymorphism.
+## ✨ Modules Implemented
+- **Administrative Module:** Movie CRUD & search, hall and seating capacity management, show scheduling with dates, times, and prices.
+- **Ticket Booking Module:** Seat availability display, reservations, rule-based cancellations, and double-booking prevention.
+- **Payment & Ticket Module:** Payment recording, ticket generation (booking ID, movie, showtime, seat), and status tracking (`reserved`, `paid`, `cancelled`, `used`).
+- **Reporting Module:** Booking reports by movie/show/date, period revenue reports, and popular movies ranking.
+- **User Module:** Login/logout, profile updates (ID locked), and role-based access control.
 
 ## 🛠️ Tech Stack
-- **Language:** Java (JDK)
-- **Concepts:** Object-Oriented Programming (OOP)
-- **Tools:** Git, GitHub Desktop
+- **Language:** Java (JDK) — OOP
+- **IDE / Tools:** NetBeans, Git, GitHub
 
 ## 🚀 How to Run
-1. Clone the repository:
 bash
-git clone https://github.com/m77mood/CinemaTicketSystem.git
+1. git clone [https://github.com/m77mood/CinemaTicketSystem.git](https://github.com/m77mood/CinemaTicketSystem.git).
 2. Open the project folder in a Java IDE (e.g., **NetBeans**, **IntelliJ IDEA**, **Eclipse**, or **VS Code**).
 3. Ensure a valid **JDK** is configured, then build and run the `Main` class.
 
