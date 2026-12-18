@@ -31,7 +31,5 @@ CinemaTicketSystem/
 └── README.md       # Project documentation
 
 ## 👤 Author
-**Mahmoud Abualwfa**  
-Faculty of Computers and Artificial Intelligence — Helwan University  
-- GitHub: https://github.com/m77mood
-- LinkedIn: https://www.linkedin.com/in/mahmoud-abu-al-wfa-65b9ba391?utm_source=share_via&utm_content=profile&utm_medium=member_android
+Built collaboratively by our PL-2 team. 
+Faculty of Computers and Artificial Intelligence — Helwan University.
